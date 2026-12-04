@@ -109,6 +109,11 @@ Mã nguồn Club Poker Texas Hold'em | Game bạn bè + Bàn riêng + Liên minh
 
 🎥 **Demo Video** | **Video giới thiệu** | **示範影片**: [Contact me](https://t.me/xuzongbin001)
 
+## 联系
+
+📱 **Telegram: @xuzongbin001**
+
+📧 **Email: masterai918@gmail.com**
 
 ## 💰 Get Source Code | Mua mã nguồn | 取得原始碼
 
@@ -123,10 +128,6 @@ Mã nguồn Club Poker Texas Hold'em | Game bạn bè + Bàn riêng + Liên minh
 
 ✅ Deployment Guide | Hướng dẫn triển khai | 部署文檔
 
-
-📱 **Telegram: @xuzongbin001**
-
-📧 **Email: masterai918@gmail.com**
 
 
 
