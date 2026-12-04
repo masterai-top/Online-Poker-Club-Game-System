@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 在线德州扑克俱乐部与私人房|德州源码|德州源碼|德州朋友局
+# 在线德州扑克俱乐部与私人房|德州扑克源码|德州源碼|德州朋友局
 
 > **Friend Game + Private Game + Alliance + USDT Payment + Multi-Language**
 > **Game bài bạn bè + Bàn riêng + Liên minh + Thanh toán USDT + Đa ngôn ngữ**
@@ -92,8 +92,9 @@ Mã nguồn Club Poker Texas Hold'em | Game bạn bè + Bàn riêng + Liên minh
 ✅ Art Assets | Tài nguyên đồ họa | 美术资源  
 ✅ Deployment Guide | Hướng dẫn triển khai | 部署文档  
 
-
+#Contact
 📱 **Telegram: @xuzongbin001**  
+
 📧 **Email: masterai918@gmail.com**
 
 
