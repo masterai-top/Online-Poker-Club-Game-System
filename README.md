@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 在线德州扑克俱乐部与私人房|德州扑克源码|德州源碼|德州朋友局
+# 在线德州扑克俱乐部与私人房|德州扑克源码|德州源碼|德州朋友局|德州俱乐部
 
 > **Friend Game + Private Game + Alliance + USDT Payment + Multi-Language**
 > **Game bài bạn bè + Bàn riêng + Liên minh + Thanh toán USDT + Đa ngôn ngữ**
